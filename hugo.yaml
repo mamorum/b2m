@@ -1,3 +1,68 @@
-baseURL: https://example.org/
-languageCode: en-us
-title: My New Hugo Project
+baseURL: "https://mamorum.github.io/b2m/"
+locale: "ja-jp"
+title: "Bkm2Md"
+theme: hextra
+
+disableKinds:
+  - taxonomy
+  - term
+
+enableRobotsTXT: true
+enableGitInfo: true
+hasCJKLanguage: true
+
+# services:
+#   googleAnalytics:
+#     id: "G-Y59F8S3N7T"
+
+outputs:
+  home: [html, llms]
+  page: [html, markdown]
+  section: [html, markdown]
+
+defaultContentLanguage: ja
+languages:
+  ja:
+    label: "日本語"
+    weight: 1
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+
+menu:
+  main:
+    - identifier: documentation
+      name: ドキュメント
+      pageRef: /docs
+      weight: 1
+    - name: ダウンロード
+      pageRef: /docs/download
+      weight: 2
+
+params:
+  description: Bkm2Md ブックマーク変換ツール
+  externalLinkDecoration: true
+  navbar:
+    displayTitle: true
+    displayLogo: true
+    # logo:
+    #   path: png/csvcft-60.png
+    width: wide
+  theme:
+    default: system
+    displayToggle: true
+  footer:
+    enable: true
+    displayCopyright: true
+    displayPoweredBy: true
+    width: normal
+  displayUpdatedDate: true
+  dateFormat: "2006-01-02"
+  page:
+    width: normal
+    contextMenu:
+      enable: true
